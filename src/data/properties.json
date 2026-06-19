@@ -1,0 +1,294 @@
+[
+  {
+    "id": "1",
+    "name": "Kigali Serena Hotel",
+    "location": "Kigali, Rwanda",
+    "country": "Rwanda",
+    "pricePerNight": 185,
+    "rating": 4.8,
+    "reviewCount": 342,
+    "stars": 5,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Pool", "Breakfast included", "Spa", "Gym", "Airport shuttle"],
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
+      "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800&q=80",
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800&q=80",
+      "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=800&q=80"
+    ],
+    "description": "Experience luxury at the heart of Kigali. This award-winning 5-star hotel offers breathtaking city views, world-class dining, and impeccable service. Perfect for business and leisure travelers seeking comfort and elegance in the Land of a Thousand Hills.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 185 },
+      { "name": "Deluxe Room", "capacity": 2, "price": 245 },
+      { "name": "Junior Suite", "capacity": 3, "price": 380 },
+      { "name": "Presidential Suite", "capacity": 4, "price": 750 }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Cape Town Waterfront Suites",
+    "location": "Cape Town, South Africa",
+    "country": "South Africa",
+    "pricePerNight": 210,
+    "rating": 4.7,
+    "reviewCount": 519,
+    "stars": 5,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Ocean view", "Restaurant", "Bar", "Concierge", "Parking"],
+    "images": [
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80",
+      "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&q=80",
+      "https://images.unsplash.com/photo-1559508551-44bff1de756b?w=800&q=80",
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&q=80"
+    ],
+    "description": "Perched above the iconic V&A Waterfront, these luxury suites offer stunning views of Table Mountain and the Atlantic Ocean. Enjoy world-class cuisine, a rooftop pool, and easy access to Cape Town's finest attractions.",
+    "roomTypes": [
+      { "name": "City View Room", "capacity": 2, "price": 210 },
+      { "name": "Mountain View Suite", "capacity": 2, "price": 295 },
+      { "name": "Ocean Suite", "capacity": 3, "price": 450 },
+      { "name": "Penthouse", "capacity": 4, "price": 890 }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Nairobi Garden Villa",
+    "location": "Nairobi, Kenya",
+    "country": "Kenya",
+    "pricePerNight": 95,
+    "rating": 4.4,
+    "reviewCount": 178,
+    "stars": 4,
+    "type": "Villa",
+    "amenities": ["Free WiFi", "Garden", "Breakfast included", "Parking", "Kitchen"],
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80",
+      "https://images.unsplash.com/photo-1601918774946-25832a4be0d6?w=800&q=80",
+      "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80",
+      "https://images.unsplash.com/photo-1560185007-5f0bb1866cab?w=800&q=80"
+    ],
+    "description": "A tranquil garden villa nestled in the leafy Karen suburb of Nairobi. This colonial-style property offers a peaceful retreat with lush gardens, safari-themed interiors, and easy access to Nairobi National Park.",
+    "roomTypes": [
+      { "name": "Garden Room", "capacity": 2, "price": 95 },
+      { "name": "Pool Villa", "capacity": 4, "price": 165 },
+      { "name": "Family Suite", "capacity": 5, "price": 220 }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Zanzibar Beach Resort",
+    "location": "Zanzibar, Tanzania",
+    "country": "Tanzania",
+    "pricePerNight": 155,
+    "rating": 4.9,
+    "reviewCount": 621,
+    "stars": 5,
+    "type": "Resort",
+    "amenities": ["Free WiFi", "Private beach", "Pool", "All inclusive", "Snorkeling", "Spa"],
+    "images": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80",
+      "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&q=80",
+      "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800&q=80",
+      "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
+    ],
+    "description": "A paradise resort on the crystal-clear shores of Zanzibar. Wake up to turquoise waters, powdery white sand beaches, and spectacular Indian Ocean sunsets. Our all-inclusive package covers meals, drinks, and water sports activities.",
+    "roomTypes": [
+      { "name": "Beach Bungalow", "capacity": 2, "price": 155 },
+      { "name": "Ocean View Suite", "capacity": 2, "price": 240 },
+      { "name": "Overwater Villa", "capacity": 2, "price": 480 },
+      { "name": "Family Bungalow", "capacity": 4, "price": 320 }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Accra City Apartments",
+    "location": "Accra, Ghana",
+    "country": "Ghana",
+    "pricePerNight": 68,
+    "rating": 4.3,
+    "reviewCount": 94,
+    "stars": 3,
+    "type": "Apartment",
+    "amenities": ["Free WiFi", "Kitchen", "AC", "Laundry", "Gym", "Parking"],
+    "images": [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80"
+    ],
+    "description": "Modern serviced apartments in the heart of Accra's vibrant business district. Perfect for extended stays, each apartment features a fully equipped kitchen, high-speed internet, and 24-hour security.",
+    "roomTypes": [
+      { "name": "Studio Apartment", "capacity": 2, "price": 68 },
+      { "name": "1-Bedroom Apartment", "capacity": 2, "price": 95 },
+      { "name": "2-Bedroom Apartment", "capacity": 4, "price": 140 }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Marrakech Riad Luxury",
+    "location": "Marrakech, Morocco",
+    "country": "Morocco",
+    "pricePerNight": 125,
+    "rating": 4.6,
+    "reviewCount": 287,
+    "stars": 4,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Rooftop terrace", "Hammam", "Breakfast included", "Pool", "Restaurant"],
+    "images": [
+      "https://images.unsplash.com/photo-1539437829697-1b4ed346e2e7?w=800&q=80",
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80",
+      "https://images.unsplash.com/photo-1561409106-2b7b-46e5-8beb-3f10f7df9ab5?w=800&q=80"
+    ],
+    "description": "An authentic Moroccan riad in the ancient medina of Marrakech. This beautifully restored 17th-century palace features intricate tilework, Moorish arches, a central courtyard pool, and a rooftop terrace with Atlas Mountain views.",
+    "roomTypes": [
+      { "name": "Classic Room", "capacity": 2, "price": 125 },
+      { "name": "Superior Room", "capacity": 2, "price": 165 },
+      { "name": "Junior Suite", "capacity": 3, "price": 245 },
+      { "name": "Riad Suite", "capacity": 4, "price": 395 }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Lagos Atlantic Towers",
+    "location": "Lagos, Nigeria",
+    "country": "Nigeria",
+    "pricePerNight": 112,
+    "rating": 4.2,
+    "reviewCount": 156,
+    "stars": 4,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Pool", "Restaurant", "Bar", "Business center", "Airport shuttle"],
+    "images": [
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80",
+      "https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800&q=80",
+      "https://images.unsplash.com/photo-1521783988139-89397d761dce?w=800&q=80"
+    ],
+    "description": "A modern business hotel in Victoria Island, Lagos. Strategically located near the financial district, this hotel offers panoramic views of the Atlantic Ocean, a rooftop infinity pool, and state-of-the-art conference facilities.",
+    "roomTypes": [
+      { "name": "Superior Room", "capacity": 2, "price": 112 },
+      { "name": "Executive Room", "capacity": 2, "price": 158 },
+      { "name": "Business Suite", "capacity": 3, "price": 265 }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Cairo Pyramids View Hotel",
+    "location": "Cairo, Egypt",
+    "country": "Egypt",
+    "pricePerNight": 89,
+    "rating": 4.5,
+    "reviewCount": 403,
+    "stars": 4,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Pyramid view", "Pool", "Restaurant", "Tours", "Breakfast included"],
+    "images": [
+      "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80",
+      "https://images.unsplash.com/photo-1572375992501-4b0892d50c69?w=800&q=80",
+      "https://images.unsplash.com/photo-1550159930-40066082a4fc?w=800&q=80",
+      "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80"
+    ],
+    "description": "Wake up to the legendary Pyramids of Giza from your hotel window. This iconic property sits just steps from the last remaining Wonder of the Ancient World, offering guided tours, a rooftop restaurant with pyramid views, and a sparkling outdoor pool.",
+    "roomTypes": [
+      { "name": "Garden Room", "capacity": 2, "price": 89 },
+      { "name": "Pyramid View Room", "capacity": 2, "price": 135 },
+      { "name": "Deluxe Suite", "capacity": 3, "price": 210 }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Kampala Nile Pearl Resort",
+    "location": "Kampala, Uganda",
+    "country": "Uganda",
+    "pricePerNight": 78,
+    "rating": 4.3,
+    "reviewCount": 112,
+    "stars": 4,
+    "type": "Resort",
+    "amenities": ["Free WiFi", "Lake view", "Pool", "Restaurant", "Safari tours", "Gym"],
+    "images": [
+      "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=800&q=80",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80",
+      "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=800&q=80",
+      "https://images.unsplash.com/photo-1501117716987-c8c394bb29df?w=800&q=80"
+    ],
+    "description": "Nestled along the shores of Lake Victoria, this resort blends luxury with nature. Enjoy stunning views of Africa's largest lake, guided gorilla-tracking tours to Bwindi Forest, and traditional Ugandan cuisine in a breathtaking setting.",
+    "roomTypes": [
+      { "name": "Lake View Room", "capacity": 2, "price": 78 },
+      { "name": "Pool Chalet", "capacity": 2, "price": 115 },
+      { "name": "Family Cottage", "capacity": 4, "price": 185 }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Dakar Teranga Boutique Hotel",
+    "location": "Dakar, Senegal",
+    "country": "Senegal",
+    "pricePerNight": 72,
+    "rating": 4.4,
+    "reviewCount": 89,
+    "stars": 4,
+    "type": "Hotel",
+    "amenities": ["Free WiFi", "Rooftop pool", "Restaurant", "Beach access", "Cultural tours", "Bar"],
+    "images": [
+      "https://images.unsplash.com/photo-1578681994506-b8f463449011?w=800&q=80",
+      "https://images.unsplash.com/photo-1587213811864-c3aa1c0c7bc6?w=800&q=80",
+      "https://images.unsplash.com/photo-1602391833977-358a52198938?w=800&q=80",
+      "https://images.unsplash.com/photo-1519449556851-5720b33024e7?w=800&q=80"
+    ],
+    "description": "A charming boutique hotel in Dakar's artistic Plateau district. Featuring vibrant West African art, a rooftop pool overlooking the Atlantic, and easy access to Île de Gorée, the Pink Lake, and the city's celebrated music scene.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 72 },
+      { "name": "Superior Room", "capacity": 2, "price": 98 },
+      { "name": "Terrace Suite", "capacity": 3, "price": 155 }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Stone Town Heritage Apartments",
+    "location": "Zanzibar Town, Tanzania",
+    "country": "Tanzania",
+    "pricePerNight": 58,
+    "rating": 4.5,
+    "reviewCount": 134,
+    "stars": 3,
+    "type": "Apartment",
+    "amenities": ["Free WiFi", "Kitchen", "AC", "Rooftop terrace", "Cultural tours", "Laundry"],
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+    ],
+    "description": "Beautifully restored apartments in the heart of Zanzibar's UNESCO-listed Stone Town. Each unit blends traditional Swahili architecture — carved wooden doors, ornate balconies — with modern comforts. Walk to the old fort, spice markets, and waterfront dhow harbour.",
+    "roomTypes": [
+      { "name": "Studio Apartment", "capacity": 2, "price": 58 },
+      { "name": "1-Bedroom Apartment", "capacity": 3, "price": 82 },
+      { "name": "2-Bedroom Apartment", "capacity": 4, "price": 118 }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Serengeti Wilderness Lodge",
+    "location": "Arusha, Tanzania",
+    "country": "Tanzania",
+    "pricePerNight": 295,
+    "rating": 4.9,
+    "reviewCount": 218,
+    "stars": 5,
+    "type": "Resort",
+    "amenities": ["Free WiFi", "Safari tours", "Pool", "Breakfast included", "Restaurant", "Spa", "Mountain view"],
+    "images": [
+      "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80",
+      "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=800&q=80",
+      "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?w=800&q=80",
+      "https://images.unsplash.com/photo-1504432842672-1a79f78e4d43?w=800&q=80"
+    ],
+    "description": "An exclusive eco-lodge at the gateway to Serengeti National Park and the Ngorongoro Crater. Twelve luxury tented suites overlook an open savanna watering hole — wake up to elephants, zebra, and giraffe at dawn. Full-board and daily game drives included.",
+    "roomTypes": [
+      { "name": "Safari Tent Suite", "capacity": 2, "price": 295 },
+      { "name": "Premium Bush Suite", "capacity": 2, "price": 420 },
+      { "name": "Family Safari Lodge", "capacity": 4, "price": 580 }
+    ]
+  }
+]
